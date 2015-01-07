@@ -4,4 +4,4 @@ Welcome to the test wiki!
 
 ## ああああ
 
-<span style="color:read">あああ</span>
+<span style="color:red">あああ</span>
