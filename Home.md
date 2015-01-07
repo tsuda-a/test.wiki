@@ -8,3 +8,8 @@ Welcome to the test wiki!
 > ていいいい
 > むむむむ
 
+ななななな
+ににににに
+ぬぬぬぬぬ
+
+
