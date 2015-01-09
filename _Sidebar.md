@@ -1,5 +1,5 @@
 # Side1
-[https://github.com/tsuda-a/test/wiki](Home1)
+[Home1](https://github.com/tsuda-a/test/wiki)
 ぬぬぬ
 
 ## Side2
